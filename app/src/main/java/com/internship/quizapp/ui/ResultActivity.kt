@@ -3,7 +3,6 @@ package com.internship.quizapp.ui
 import android.content.Intent
 import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity
-import androidx.core.content.IntentCompat
 import androidx.recyclerview.widget.LinearLayoutManager
 import com.internship.quizapp.R
 import com.internship.quizapp.data.model.AnswerReviewItem
